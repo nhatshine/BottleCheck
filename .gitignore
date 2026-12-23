@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+dataset/
+*.jpg
+*.png
+*.mp4
+*.csv
+*.log
+.vscode/
+.idea/
+runs/
+*.pt
